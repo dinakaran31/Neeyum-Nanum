@@ -1,0 +1,158 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    text-align: center;
+    overflow-x: hidden;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    max-width: 600px;
+    margin: auto;
+    position: relative;
+}
+
+/* Title */
+.title {
+    color: white;
+    font-size: 2.3rem;
+    margin-bottom: 20px;
+}
+
+/* Image */
+.photo {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 6px solid white;
+    object-fit: cover;
+    margin: 20px 0;
+    box-shadow: 0 0 25px rgba(255,255,255,0.8);
+}
+
+/* Romantic Message */
+.message {
+    color: white;
+    font-size: 1.1rem;
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+/* Valentine Box */
+.code-block {
+    background: rgba(255,255,255,0.2);
+    padding: 18px;
+    border-radius: 20px;
+    display: inline-block;
+    color: white;
+    margin-top: 20px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(255,255,255,0.3);
+}
+
+/* Question */
+.question {
+    color: white;
+    margin-top: 35px;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+/* Buttons Wrapper */
+.buttons {
+    margin-top: 25px;
+    position: relative;
+}
+
+/* Buttons */
+button {
+    padding: 12px 28px;
+    font-size: 1rem;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin: 10px;
+}
+
+/* YES Button */
+#yes {
+    background-color: red;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#yes:hover {
+    transform: scale(1.1);
+}
+
+/* NO Button */
+#no {
+    background-color: white;
+    color: red;
+    position: absolute;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* 🌹 Falling Roses */
+.rose {
+    position: fixed;
+    top: -50px;
+    font-size: 30px;
+    animation: fall 5s linear forwards;
+    pointer-events: none;
+    z-index: 999;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 600px) {
+
+    .title {
+        font-size: 1.8rem;
+    }
+
+    .photo {
+        width: 180px;
+        height: 180px;
+    }
+
+    .message {
+        font-size: 1rem;
+    }
+
+    .code-block {
+        font-size: 1.1rem;
+        padding: 15px;
+    }
+
+    .question {
+        font-size: 1.3rem;
+    }
+
+    button {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+    }
+}
